@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <!-- ✅ Use a direct image link instead of Google search result -->
+        <img src="https://gsu.edu.so/wp-content/uploads/2019/10/cropped-New-website-logo-300x300.png" alt="logo" class="logo">
+        <h2>University management</h2>
+    </header>
+
+    <nav>
+        <a href="{{ url_for('home') }}">home</a>
+        <a href="{{ url_for('about') }}">about</a>
+        <a href="{{ url_for('contact') }}">contact</a>
+        <a href="{{ url_for('add_student') }}">add student</a>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        &copy; 2025 University management
+    </footer>
+</body>
+</html>

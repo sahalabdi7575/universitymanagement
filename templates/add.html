@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Add Student</h3>
+<form method="POST">
+  <p>  <input type="text" name="name" placeholder="Enter student name" required></p>
+   <p> <input type="text" name="faculty" placeholder="Enter faculty" required></p>
+    <button type="submit">Add</button>
+</form>
+{% endblock %}
